@@ -1,0 +1,1 @@
+[Local setup](https://github.com/Karmello/puzzle-games/wiki/Local-setup)
