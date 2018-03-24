@@ -4,5 +4,5 @@
 * [`/src/js/app`](https://github.com/Karmello/puzzle-games/tree/master/src/js/app) - singletons connected to Redux that can dispatch actions
 * [`/src/js/pages`](https://github.com/Karmello/puzzle-games/tree/master/src/js/pages) - Redux aware components that get mounted on specific route enter
 * [`/src/js/game`](https://github.com/Karmello/puzzle-games/tree/master/src/js/game) - everything that can be used by multiple engines
-* [`/src/js/gameOptions`](https://github.com/Karmello/puzzle-games/tree/master/src/js/gameOptions) - ...
 * [`/src/js/engines`](https://github.com/Karmello/puzzle-games/tree/master/src/js/engines) - separate games, all inherit from `Game` and are also Redux aware
+* [`/src/js/gameOptions`](https://github.com/Karmello/puzzle-games/tree/master/src/js/gameOptions) - single engine configuration components
