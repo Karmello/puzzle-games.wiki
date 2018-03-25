@@ -1,1 +1,2 @@
 * `/auth` - there is always automatic redirection to this route on first application load due to need of user authentication, if successful - redirection to the initial url will occure, if not - this route will stay active
+* `/games/{category}` - redirection to this route will happen after successful user authentication when coming to `/auth` from `/`
