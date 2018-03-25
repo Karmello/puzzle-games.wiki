@@ -1,4 +1,4 @@
 * `/`
 * `/auth`
 * `/games/{category}`
-* `/games/sliding/BossPuzzle`
+* `/games/sliding/boss-puzzle`
