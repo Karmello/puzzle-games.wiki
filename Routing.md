@@ -1,1 +1,1 @@
-* `/auth` - there is always automatic redirection to this route on first application load due to need of user authentication
+* `/auth` - there is always automatic redirection to this route on first application load due to need of user authentication, if successful - redirection to initial url will occure, if not - this route will stay active
