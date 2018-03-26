@@ -2,5 +2,4 @@
 * [[Local setup|Local-setup]]
 * [[Basic workflow|Basic-workflow]]
 * [[Source code structure|Source-code-structure]]
-* [[Example routes|Example-routes]]
-* [[Example route]]
+* [[Example routes]]
