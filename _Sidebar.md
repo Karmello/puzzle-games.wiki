@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Local setup|Local-setup]]
-* [[Basic workflow|Basic-workflow]]
-* [[Source code structure|Source-code-structure]]
+* [[Local setup]]
+* [[Basic workflow]]
+* [[Source code structure]]
 * [[Example routes]]
