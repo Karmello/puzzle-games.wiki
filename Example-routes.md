@@ -16,3 +16,4 @@
 
 * `/games/sliding/boss-puzzle?dimension=3&mode=NUM`
   * game route with game options provided
+  * query parameters validation will be performed to make sure of proper format and values
