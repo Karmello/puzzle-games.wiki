@@ -2,4 +2,5 @@
 * [[Local setup]]
 * [[Basic workflow]]
 * [[Source code structure]]
+* [[Components tree]]
 * [[Example routes]]
