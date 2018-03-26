@@ -8,7 +8,7 @@
 
 * `/games/sliding`
   * the default route to go to after successful authentication
-  * the `category` parameter is persisted in the local storage
+  * the category parameter is persisted in the local storage
 
 * `/games/sliding/boss-puzzle`
   * game route with no game options provided as a query string
