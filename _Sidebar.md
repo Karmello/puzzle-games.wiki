@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Local setup]]
 * [[Basic workflow]]
-* [[Application]]
+* Application
   * [[Source code structure]]
   * [[Components tree]]
   * [[Example routes]]
