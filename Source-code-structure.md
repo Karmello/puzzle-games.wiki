@@ -6,7 +6,7 @@
 
 [<b>`/src/js/app`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/app) - singletons connected to Redux store that can dispatch actions
 
-[<b>`/src/js/pages`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/pages) - Redux aware components that get mounted on specific route enter
+[<b>`/src/js/pages`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/pages) - Redux aware components that get mounted on a specific route enter
 
 [<b>`/src/js/engines`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/engines) - separate games all inheriting from `Game` and also Redux aware
 
