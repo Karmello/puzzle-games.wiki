@@ -8,7 +8,7 @@
 
 [<b>`/src/js/pages`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/pages) - Redux aware components that get mounted on a specific route enter
 
-[<b>`/src/js/engines`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/engines) - separate games all inheriting from `Game` and also Redux aware
+[<b>`/src/js/engines`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/engines) - separate games inheriting from `Game` and also Redux aware
 
 [<b>`/src/js/gameOptions`</b>](https://github.com/Karmello/puzzle-games/tree/master/src/js/gameOptions) - single engine configuration components
 
