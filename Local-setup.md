@@ -4,6 +4,6 @@
 
 * `npm run start` will automagically navigate to `localhost:3000`
 
-* `npm test` to run tests
+* `npm test-win` to run tests
 
 * `npm run storybook` to see stories
